@@ -1,6 +1,6 @@
 Il database MySQL "Ristorante" ha il seguente schema (disegnato con [questa webapp](http://ondras.zarovi.cz/sql/demo/)):
 
-![](https://github.com/claudio-unipv/Progetto-I/blob/master/Progetto-I/image/SchemaSql.PNG)
+![](https://github.com/A7F/Progetto-I/blob/master/Progetto-I/image/SchemaSql.PNG)
 
 La table Impiegati può essere popolata automaticamente con valori di default per testare il funzionamento del programma nei vari casi d'uso. Al termine della procedura di popolamento automatico avrà queste tuple:
 
