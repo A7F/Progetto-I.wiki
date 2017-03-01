@@ -7,6 +7,6 @@ Hibernate esegue un commit (che nel programma è chiamato "snapshot") sulla base
 
 In particolare, ecco il flowchart delle azioni che esegue il programma durante l' avvio per quanto riguarda la connessione, eventuale creazione ed avvio di snapshot sulla base di dati:
 
-![](https://github.com/claudio-unipv/Progetto-I/blob/master/Progetto-I/image/firststart2.png)
+![](https://github.com/A7F/Progetto-I/blob/master/Progetto-I/image/firststart2.png)
 
 Il thread si arresta solo quando l'utente termina il programma.
