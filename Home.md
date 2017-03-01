@@ -24,3 +24,6 @@ Il progetto consiste nel creare un sistema di gestione di un ristorante: i camer
 * [Base di dati](https://github.com/claudio-unipv/Progetto-I/wiki/Database-SQL)
     - schema
     - [gestione](https://github.com/claudio-unipv/Progetto-I/wiki/Gestione-del-database)
+
+###Note Importanti
+Il progetto è stato consegnato ed è stato giudicato positivamente a febbraio 2017 (non ricordo il giorno). Siccome la repository principale sta per essere eliminata, i link e le immagini di questa wiki potrebbero risultare corrotti. Li modificherò al più presto!
