@@ -1,8 +1,8 @@
-##Benvenuti nella wiki del Progetto-I!
+## Benvenuti nella wiki del Progetto-I!
 
 Il progetto consiste nel creare un sistema di gestione di un ristorante: i camerieri potranno utilizzarlo per raccogliere le ordinazioni ai tavoli, così come il cuoco potrà usarlo per visualizzare cosa cucinare mentre il conto verrà aggiornato automaticamente sul sistema che fungerà da cassa.
 
-##Mappa della sezione wiki:
+## Mappa della sezione wiki:
 * [Home](https://github.com/claudio-unipv/Progetto-I/wiki)
 * [Casi d'uso](https://github.com/A7F/Progetto-I/wiki/Casi-d'-uso)
     - [autenticazione](https://github.com/A7F/Progetto-I/wiki/Autenticazione)
@@ -25,7 +25,7 @@ Il progetto consiste nel creare un sistema di gestione di un ristorante: i camer
     - schema
     - [gestione](https://github.com/A7F/Progetto-I/wiki/Gestione-del-database)
 
-###Note Importanti
+### Note Importanti
 Il progetto è stato consegnato ed è stato giudicato positivamente a febbraio 2017 (non ricordo il giorno). Siccome la repository principale sta per essere eliminata, i link e le immagini di questa wiki potrebbero risultare corrotti. Li modificherò al più presto! Inoltre, la documentazione relativa ai diagrammi di dominio e di classe non è ben fatta essendo riferita ad una versione troppo giovane dell' applicazione.
 
 La repository principale, ad ogni modo, la trovate a [questo link](https://github.com/Claudio-unipv/Progetto-I).
